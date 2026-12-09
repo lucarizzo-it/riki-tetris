@@ -1,0 +1,10 @@
+RIKI-TETRIS - installazione su iPhone (PWA)
+
+1) Pubblica la cartella su un hosting HTTPS statico (la PWA offline richiede HTTPS):
+   - GitHub Pages: crea un repository, carica TUTTI i file di questa cartella
+     (index.html, manifest.webmanifest, sw.js, cartella icons), poi
+     Settings > Pages > Deploy from branch (main, / root).
+   - In alternativa: Netlify Drop (app.netlify.com/drop) - trascina la cartella.
+2) Sull'iPhone apri il link HTTPS con SAFARI (non da WhatsApp).
+3) Tocca Condividi (quadrato con freccia) > "Aggiungi alla schermata Home" > Aggiungi.
+4) Apri RIKI-TETRIS dall'icona: la prima volta serve la connessione, poi funziona anche offline.
